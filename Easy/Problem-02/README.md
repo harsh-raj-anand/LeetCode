@@ -37,4 +37,4 @@ Given an array `nums` consisting of `2n` elements in the form `[x1, x2, ..., xn,
 
 ## Solution
 
-See [solution.py](./solution.py).
+See [Solution.py](./Solution.py).

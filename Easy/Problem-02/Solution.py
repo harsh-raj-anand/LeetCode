@@ -7,3 +7,4 @@ class Solution(object):
             ans.append(nums[i + n])
 
         return ans
+    

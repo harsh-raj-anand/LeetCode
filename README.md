@@ -6,10 +6,10 @@ A collection of my LeetCode problem solutions, organized by difficulty with prob
 
 | Difficulty | Problems Solved |
 |:---:|:---:|
-| Easy | 3 |
+| Easy | 5 |
 | Medium | 0 |
 | Hard | 0 |
-| **Total** | **3** |
+| **Total** | **5** |
 
 ## Repository Structure
 

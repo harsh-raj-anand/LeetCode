@@ -35,3 +35,4 @@ Given an array of strings `strs`, find the longest common prefix shared by every
 ## Solution
 
 See [Solution.py](./Solution.py).
+
